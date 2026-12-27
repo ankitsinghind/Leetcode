@@ -49,6 +49,7 @@
 | [0344-reverse-string](https://github.com/ankitsinghind/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ankitsinghind/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ankitsinghind/Leetcode/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/ankitsinghind/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0268-missing-number](https://github.com/ankitsinghind/Leetcode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankitsinghind/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [2409-count-days-spent-together](https://github.com/ankitsinghind/Leetcode/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/ankitsinghind/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,4 +124,8 @@
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ankitsinghind/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ankitsinghind/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
